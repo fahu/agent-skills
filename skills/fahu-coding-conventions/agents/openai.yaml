@@ -1,0 +1,3 @@
+interface:
+  display_name: "Fahu Coding Conventions"
+  short_description: "Apply coding conventions and multiline control flow"

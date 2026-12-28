@@ -1,5 +1,5 @@
 ---
-name: coding-conventions
+name: fahu-coding-conventions
 description: Apply coding conventions when writing, editing, or reviewing code. Require multiline if statements with explicit block bodies, including guard clauses and early returns.
 ---
 

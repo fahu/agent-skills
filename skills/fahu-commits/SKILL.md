@@ -1,5 +1,5 @@
 ---
-name: commits
+name: fahu-commits
 description: Prepare, create, or amend atomic Git commits with conventional messages and optional ticket prefixes. Use when asked to commit changes, amend a commit, split changes into commits, or draft a commit message.
 license: Apache-2.0
 ---

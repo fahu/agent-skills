@@ -1,5 +1,5 @@
 ---
-name: github-pr-management
+name: fahu-github-pr-management
 description: Manage GitHub pull requests the agent is responsible for, including evaluating review feedback, making changes, and replying to reviewers. Use when maintaining an assigned PR or addressing its feedback, not when only reviewing someone else's PR.
 ---
 

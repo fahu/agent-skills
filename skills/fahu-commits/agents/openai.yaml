@@ -1,3 +1,3 @@
 interface:
-  display_name: "Commits"
+  display_name: "Fahu Commits"
   short_description: "Prepare, create, and amend atomic Git commits"
